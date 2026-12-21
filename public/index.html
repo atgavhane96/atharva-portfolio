@@ -52,7 +52,8 @@
           <a href="https://www.linkedin.com/in/atharva-gavhane-a10872416" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon"><use href="#arrow-up"/></svg></a>
         </div>
       </div>
-      <div class="portrait-wrap">
+      <div class="portrait-wrap" data-tilt>
+        <div class="portrait-orbit" aria-hidden="true"></div>
         <div class="portrait-frame">
           <img src="/assets/atharva-portrait.webp" alt="Atharva Gavhane" width="900" height="1191" fetchpriority="high">
           <div class="portrait-caption"><span>PROFILE / 01</span><span>BENGALURU, IN</span></div>
@@ -67,18 +68,36 @@
         <div><span class="fact-label">Focus</span><strong>AI &amp; ML</strong></div>
       </div>
     </div>
+    <section class="achievement wrap" aria-labelledby="achievement-title" data-tilt>
+      <div class="achievement-emblem" aria-hidden="true"><span>WQ</span></div>
+      <div class="achievement-copy">
+        <div class="section-kicker">Career milestone</div>
+        <h2 id="achievement-title">WorldQuant Consultant</h2>
+        <p>I started consulting with WorldQuant during my first year of engineering. Earning from my work while studying is a milestone I’m proud of.</p>
+        <button type="button" class="text-action" data-project="worldquant">Explore the milestone <svg class="icon"><use href="#arrow-right"/></svg></button>
+      </div>
+      <span class="achievement-date">Nov 2026 – Present</span>
+    </section>
     <section id="work" class="section wrap">
       <div class="section-heading">
         <div><div class="section-kicker"><span>01</span> / Selected work</div><h2>Projects &amp; contributions</h2></div>
         <p>A selection of things I have built, explored and contributed to.</p>
       </div>
       <div class="project-grid">
-        <article class="project-card">
-          <div class="project-art"><img src="/assets/suraksha.svg" alt="" width="640" height="360"></div>
+        <article class="project-card featured-card" data-tilt>
+          <div class="project-art ar-scene" aria-hidden="true">
+            <div class="scene-grid"></div>
+            <div class="terrain-layer terrain-bottom"></div>
+            <div class="terrain-layer terrain-middle"></div>
+            <div class="terrain-layer terrain-top"></div>
+            <div class="scene-target"><span></span></div>
+            <span class="scene-label">SURAKSHA / AR</span>
+          </div>
           <div class="card-content">
             <div class="card-meta"><span>01 / Hackathon</span><span class="tag">AR</span></div>
             <h3>Suraksha AR</h3>
-            <p>An augmented reality concept for helping miners practice responses to hazardous situations.</p>
+            <p>An augmented reality learning concept for mining safety. Designed to help learners recognize hazards and practise responses in a simulated environment.</p>
+            <div class="tech-stack" aria-label="Technologies used"><span>Unity</span><span>Google ARCore</span><span>SQLite</span></div>
             <button type="button" class="text-action" data-project="suraksha">Read project brief <svg class="icon"><use href="#arrow-right"/></svg></button>
           </div>
         </article>
