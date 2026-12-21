@@ -1,5 +1,7 @@
 # Atharva Gavhane Portfolio
 
+Live site: https://atharva-portfolio-fawn.vercel.app
+
 A responsive static portfolio with selected projects, a searchable GitHub
 repository index, a public resume and links to GitHub and LinkedIn.
 
@@ -25,5 +27,6 @@ resume. The original private file is not included in this repository.
 ## Deploy
 
 The Vercel configuration serves the `public` directory as a static site.
-Deploy from this directory with the Vercel CLI or import the GitHub repository
-into Vercel.
+This directory is linked locally to the Vercel project. To publish an update
+from this directory, run `vercel deploy --prod`. GitHub and Vercel currently
+receive updates separately.
