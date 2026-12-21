@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a8c7a2" stroke-opacity=".18" stroke-width="1"/></pattern>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#163e35"/><stop offset="1" stop-color="#234d40"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h640v360H0z"/><path fill="url(#grid)" d="M0 0h640v360H0z"/>
+  <g fill="none" stroke="#9ed6a5" stroke-width="2" opacity=".84">
+    <path d="M-30 275C55 265 75 199 147 192s92-71 155-83 85 40 137 23 89-80 213-66"/>
+    <path d="M-27 291c88-11 111-72 181-80s93-72 152-84 82 40 137 24 92-79 219-67"/>
+    <path d="M-25 307c92-11 115-69 186-78s92-70 148-82 80 41 136 23 97-76 224-65"/>
+    <path d="M-21 325c94-14 120-68 187-77s95-70 148-80 81 41 137 23 100-75 225-66"/>
+    <path d="M-15 344c102-18 123-66 188-76s93-68 145-80 83 40 138 24 104-71 222-63"/>
+    <path d="M18 365c99-26 116-61 164-71s91-68 140-79 83 37 139 20 110-70 220-62"/>
+    <path d="M77 369c64-29 80-47 114-55s89-67 136-77 82 37 139 20 113-65 213-59"/>
+    <path d="M147 372c37-28 52-36 74-40s66-61 111-69 83 33 137 17 114-60 207-56"/>
+    <path d="M224 367c37-32 70-77 112-83s83 30 136 15 118-56 203-51"/>
+    <path d="M285 369c23-29 36-55 60-60s81 29 129 12 121-50 205-47"/>
+  </g>
+  <g stroke="#d8eea5" fill="none" stroke-width="2"><path d="M242 83v-17h19m119 0h19v17m0 91v17h-19m-119 0h-19v-17"/><circle cx="320" cy="128" r="27"/><path d="M320 95v66m-33-33h66"/></g>
+  <g fill="#d8eea5" font-family="monospace" font-size="13" letter-spacing="2"><text x="24" y="32">SURAKSHA / AR</text><text x="24" y="337">TERRAIN SIMULATION</text></g>
+</svg>

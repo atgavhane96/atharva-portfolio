@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs><pattern id="lines" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20 20 0" stroke="#6a8464" opacity=".16"/></pattern></defs>
+  <path fill="#e8dfc5" d="M0 0h640v360H0z"/><path fill="url(#lines)" d="M0 0h640v360H0z"/>
+  <rect x="89" y="55" width="462" height="250" rx="17" fill="#a9bca1" transform="translate(8 8)"/>
+  <rect x="89" y="55" width="462" height="250" rx="17" fill="#193b32" stroke="#193b32" stroke-width="3"/>
+  <path d="M89 98h462" stroke="#77917b" stroke-width="2"/>
+  <g fill="#d8eea5"><circle cx="112" cy="77" r="5"/><circle cx="130" cy="77" r="5"/><circle cx="148" cy="77" r="5"/></g>
+  <g font-family="monospace" font-size="19" fill="#e5f0ce"><text x="115" y="139">$ ffmpeg -i nature.mp4</text><text x="115" y="173" fill="#a7c69f">  media conversion</text><text x="115" y="214">$ qrencode -o qr.png</text><text x="115" y="248" fill="#a7c69f">  generate QR image</text></g>
+  <path d="M116 272h12v5h-12z" fill="#d8eea5"/>
+  <g fill="#45634b" font-family="monospace" font-size="13" letter-spacing="2"><text x="24" y="32">TOOLS / TERMINAL</text><text x="24" y="337">CLI EXERCISES</text></g>
+</svg>
